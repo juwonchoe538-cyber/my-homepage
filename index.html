@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jVision · 최주원</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+          <h1>
+            <button onclick="showPage('main')">jVision</button>
+          </h1>
+          <nav>
+            <ul>
+              <li>
+                <button onclick="showPage('about')">About</button>
+              </li>
+               <li>
+                <button onclick="showPage('features')">Features</button>
+               </li>
+                <li>
+                  <button onclick="showPage('portfolio')">Portfolio</button>
+                </li>
+                <li>
+                  <button onclick="showPage('contact')">Contact</button>
+                </li>
+            </ul>
+          </nav>
+        </div>
+    </header>
+
+
+    <main id="main" class="page">
+      <div class="container">
+        <h4>Welcome</h4>
+        <h2>I'M A <span>Front-End Developer</span></h2>
+        <p>전주비전대학교 컴퓨터정보과 1학년 최주원입니다.</p>
+        <button class="download">DOWNLOAD CV</button>
+      </div>
+    </main>
+
+    <section id="features" class="do page is-hidden">
+        <div class="container">
+        <div class="title">
+           <h4>Features</h4>
+           <h2>What I Do</h2>
+        </div>
+        <div class="do-me">
+          <div class="do-inner">
+            <div class="icon">
+               <i class="fa-brands fa-html5"></i>
+            </div>
+            <div class="content">
+               <h3>HTML5</h3>
+               <p>최신 웹 표준을 기반으로 한 마크업 언어</p>
+               <h3>CSS</h3>
+               <p>최신 웹 표준을 기반으로 한 스타일 시트 언어</p>
+               <h3>BootStrap v5.0</h3>
+               <p>최신 웹 표준을 기반으로 한 반응형 웹 디자인 프레임워크</p>
+            </div>
+          </div>
+        </div>
+    </div>
+    </section>
+
+
+    <section id="about" class="about page is-hidden">
+       <div class="container">
+          <div class="title">
+            <h4>Who Am I</h4>
+            <h2>About Me</h2>
+          </div>
+           <div class="about-self">
+            <div class="left">
+               <img src="me_alone.jpg" alt="샘플이미지">
+            </div>
+            <div class="right">
+               <h3>Hello, <strong>나는 최주원이야.</strong></h3>
+               <p>나는 전주비전대학교 컴퓨터정보과 1학년 학생이야.</p>
+               <p>나는 프론트엔드 개발자가 되고싶어.</p>
+               <p>나는 학교에서 배운 HTML, CSS, JavaScript 기술을 바탕으로 프로젝트를 진행하고 싶어.</p>
+               </div>
+            </div>
+           </div>
+    </section>
+
+
+    <section id="portfolio" class="portfolio page is-hidden">
+       <div class="container">
+        <div class="title">
+           <h4>PORTFOLIOBACK</h4>
+           <h2>PortFolio</h2>
+        </div>
+        <div class="portfolio-me">
+           <div class="portfolio-inner">
+              <img src="mock1.png" alt="샘플이미지">
+              <strong>BRANDING</strong>
+              <h3>Package Design</h3>
+           </div>
+           <div class="portfolio-inner">
+               <img src="mock2.png" alt="샘플이미지">
+               <strong>DEVELOPMENT</strong>
+               <h3>Package Design</h3>
+           </div>
+           <div class="portfolio-inner">
+               <img src="mock3.png" alt="샘플이미지">
+               <strong>MARKETING</strong>
+               <h3>Coka Cola</h3>
+           </div>
+           <div class="portfolio-inner">
+               <img src="mock4.png" alt="샘플이미지">
+               <strong>APP</strong>
+               <h3>FaceBook Clone</h3>
+           </div>
+           <div class="portfolio-inner">
+               <img src="mock5.png" alt="샘플이미지">
+               <strong>APP</strong>
+               <h3>Netflix Clone</h3>
+           </div>
+           <div class="portfolio-inner">
+               <img src="mock6.png" alt="샘플이미지">
+               <strong>WEB</strong>
+               <h3>FirmBee Web</h3>
+           </div>
+        </div>
+       </div>
+    </section>
+
+
+    <section id="contact" class="contact page is-hidden">
+       <div class="container">
+         <div class="title">
+            <h4>CONTACT</h4>
+            <h2>Contact With Me</h2>
+         </div>
+         <div class="contact-me">
+           <div class="left">
+             <div class="card">
+                <div class="icon">
+                   <i class="fa-solid fa-phone-volume"></i>
+                </div>
+                <div class="info-text">
+                   <h3>phone</h3>
+                   <p>010-2222-1111</p>
+                </div>
+             </div>
+           </div>
+           <div class="right">
+             <form action="#">
+                <div class="form-group">
+                   <label for="name">name</label>
+                   <input type="text" id="name">
+                </div>
+                <div class="form-group">
+                   <label for="email">email</label>
+                   <input type="text" id="email">
+                </div>
+                <div class="form-group">
+                   <label for="msg">message</label>
+                   <textarea id="msg"></textarea>
+                </div>
+                <button type="submit">send</button>
+             </form>
+           </div>
+         </div>
+       </div>
+    </section>
+
+    <script>
+      function showPage(id) {
+        document.querySelectorAll('.page').forEach(function (p) {
+          p.classList.add('is-hidden');
+        });
+        var target = document.getElementById(id);
+        if (target) target.classList.remove('is-hidden');
+        window.scrollTo(0, 0);
+      }
+    </script>
+</body>
+</html>
